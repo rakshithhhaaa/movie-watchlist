@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0e1a2e"/>
+    </radialGradient>
+    <radialGradient id="face" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4a9eff"/>
+      <stop offset="100%" stop-color="#1e6abf"/>
+    </radialGradient>
+  </defs>
+  <!-- background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#bg)" rx="8"/>
+  <!-- shield outline -->
+  <path d="M32 6 L52 14 L52 34 C52 46 32 58 32 58 C32 58 12 46 12 34 L12 14 Z"
+        fill="none" stroke="#3dffa0" stroke-width="2.5" stroke-linejoin="round" opacity="0.7"/>
+  <!-- face circle -->
+  <circle cx="32" cy="30" r="13" fill="url(#face)" opacity="0.9"/>
+  <!-- eyes -->
+  <circle cx="27" cy="27" r="2.5" fill="#e8f4ff"/>
+  <circle cx="37" cy="27" r="2.5" fill="#e8f4ff"/>
+  <!-- smile -->
+  <path d="M26 34 Q32 39 38 34" fill="none" stroke="#e8f4ff" stroke-width="2" stroke-linecap="round"/>
+  <!-- scan lines -->
+  <line x1="16" y1="28" x2="20" y2="28" stroke="#3dffa0" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="44" y1="28" x2="48" y2="28" stroke="#3dffa0" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="16" y1="32" x2="20" y2="32" stroke="#3dffa0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <line x1="44" y1="32" x2="48" y2="32" stroke="#3dffa0" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

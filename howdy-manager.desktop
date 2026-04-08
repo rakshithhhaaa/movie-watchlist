@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Howdy Manager
+GenericName=Face Authentication Manager
+Comment=Manage Howdy face authentication settings, enroll faces, and configure PAM integration
+Exec=/usr/local/bin/howdy-manager
+Icon=howdy-manager
+Terminal=false
+Categories=Settings;Security;System;
+Keywords=face;recognition;authentication;biometric;login;unlock;howdy;
+StartupWMClass=howdy-manager
+StartupNotify=true
